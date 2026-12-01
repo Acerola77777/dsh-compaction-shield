@@ -1,0 +1,266 @@
+[
+  {
+    "seq": 101,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 102,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 103,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 104,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "text",
+        "text": "<我的回复 第4段>"
+      }
+    ]
+  },
+  {
+    "seq": 105,
+    "type": "user/message",
+    "role": "user",
+    "sourceKind": "user",
+    "content": [
+      {
+        "type": "text",
+        "text": "<ta 第1条>"
+      }
+    ]
+  },
+  {
+    "seq": 106,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 107,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "text",
+        "text": "<我的回复 第6段>"
+      }
+    ]
+  },
+  {
+    "seq": 108,
+    "type": "user/message",
+    "role": "user",
+    "sourceKind": "user",
+    "content": [
+      {
+        "type": "text",
+        "text": "<ta 第2条>"
+      }
+    ]
+  },
+  {
+    "seq": 109,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 110,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 111,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "text",
+        "text": "<我的回复 第9段>"
+      }
+    ]
+  },
+  {
+    "seq": 112,
+    "type": "user/message",
+    "role": "user",
+    "sourceKind": "user",
+    "content": [
+      {
+        "type": "image",
+        "text": ""
+      },
+      {
+        "type": "text",
+        "text": "<ta 第3条>"
+      }
+    ]
+  },
+  {
+    "seq": 113,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 114,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 115,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 116,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "tool-call",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "seq": 117,
+    "type": "assistant/message",
+    "role": "assistant",
+    "sourceKind": "model",
+    "content": [
+      {
+        "type": "reasoning",
+        "text": "<思考内容（占位）>"
+      },
+      {
+        "type": "text",
+        "text": "<我的回复 第14段>"
+      }
+    ]
+  }
+]

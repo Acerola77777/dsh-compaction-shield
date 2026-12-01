@@ -1,0 +1,9 @@
+node_modules/
+state.json
+state.json.tmp
+logs/
+pins/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db

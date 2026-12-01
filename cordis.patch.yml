@@ -1,0 +1,4 @@
+# dsh-compaction-shield：仅保护主智能体会话，子智能体与干活预设自动跳过。
+- insert:
+    - id: dsh-compaction-shield
+      name: dsh-compaction-shield
