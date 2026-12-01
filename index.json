@@ -1,0 +1,53 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Local Plugins",
+    "zh": "本地插件"
+  },
+  "description": {
+    "en": "Plugins published from github.com/Acerola77777 — installed straight from the repository, no registry needed.",
+    "zh": "从 github.com/Acerola77777 发布的插件 —— 直接按提交哈希从仓库安装，不经过 npm。"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-compaction-shield",
+      "title": {
+        "en": "Compaction Shield",
+        "zh": "压缩护盾"
+      },
+      "description": {
+        "en": "Reminds you before context compaction and re-injects an identity anchor after it. Fully local, no network, no model calls.",
+        "zh": "压缩前提醒、压缩后补一段身份锚点。纯本地，不联网，不调模型。"
+      },
+      "author": "Acerola77777",
+      "homepage": "https://github.com/Acerola77777/dsh-compaction-shield",
+      "repository": {
+        "url": "https://github.com/Acerola77777/dsh-compaction-shield"
+      },
+      "metadata": {
+        "keywords": ["compaction", "context", "memory", "shield", "本地", "压缩"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1796075400,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Acerola77777/dsh-compaction-shield",
+            "commit": "5c665a56b5ccc3513ff303fe289b3a397dd30f0a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
